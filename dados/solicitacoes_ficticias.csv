@@ -1,0 +1,301 @@
+id_solicitacao,paciente_ficticio,hospital_origem,hospital_destino,data_abertura,data_conclusao,tipo_solicitacao,status,sla_horas,tempo_resposta_horas,dentro_sla
+SOL-0001,Luna Estrelinha,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-02-11 10:45,2026-02-11 14:13,Cirurgia eletiva,Autorizado,6,3.47,Sim
+SOL-0002,Pedro Pedregulho,Hospital do Bairro Feliz,Santa Rosa da Silva,2026-03-06 11:00,2026-03-06 12:14,Internação,Autorizado,6,1.24,Sim
+SOL-0003,Rafa Relâmpago,Santa Casa da Imaginação,Hospital Central das Flores,2026-01-08 17:00,2026-01-09 00:24,Internação,Autorizado,12,7.4,Sim
+SOL-0004,Ana Banana,UPA Nilvare,Hospital das Casas,2026-02-20 08:15,2026-02-20 09:47,Exame de alta complexidade,Autorizado,6,1.54,Sim
+SOL-0005,Luna Estrelinha,Clínica Pé de Feijão,Santa Rosa da Silva,2026-01-16 17:30,2026-01-17 00:46,UTI,Autorizado,12,7.28,Sim
+SOL-0006,Florzinha Nunes,Hospital das Casas,Clínica Pé de Feijão,2026-03-12 19:00,2026-03-12 22:16,Remoção,Autorizado,6,3.28,Sim
+SOL-0007,João Trator,Santa Casa da Imaginação,Hospital Central das Flores,2026-02-10 15:45,2026-02-11 10:36,UTI,Autorizado,24,18.85,Sim
+SOL-0008,Bia Bolinha,UPA Nilvare,Clínica Pé de Feijão,2026-02-08 16:45,2026-02-09 01:52,Internação,Autorizado,24,9.13,Sim
+SOL-0009,Robô Marques,Santa Rosa da Silva,Hospital das Casas,2026-02-23 10:30,2026-02-24 03:24,Internação,Negado,12,16.9,Não
+SOL-0010,Robô Marques,Hospital do Bairro Feliz,Santa Rosa da Silva,2026-03-15 20:30,2026-03-16 11:30,Remoção,Pendente,24,15.01,Sim
+SOL-0011,Ana Banana,Hospital das Casas,UPA do Lago Azul,2026-01-09 09:30,2026-01-09 19:12,Cirurgia eletiva,Autorizado,48,9.7,Sim
+SOL-0012,Luna Estrelinha,Hospital Central das Flores,Hospital do Bairro Feliz,2026-03-29 15:30,2026-04-01 08:03,Exame de alta complexidade,Autorizado,48,64.56,Não
+SOL-0013,Ana Banana,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-03-20 09:45,2026-03-20 12:01,UTI,Autorizado,6,2.28,Sim
+SOL-0014,Dona Abobrinha Silva,Clínica Pé de Feijão,Hospital do Bairro Feliz,2026-03-05 09:15,2026-03-06 03:07,UTI,Pendente,48,17.87,Sim
+SOL-0015,Robô Marques,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-03-12 12:45,2026-03-12 23:39,UTI,Autorizado,24,10.9,Sim
+SOL-0016,Carlos Carrossel,Clínica Pé de Feijão,Hospital do Bairro Feliz,2026-01-23 10:15,2026-01-23 20:01,UTI,Autorizado,12,9.78,Sim
+SOL-0017,Pedro Pedregulho,Santa Rosa da Silva,Hospital Central das Flores,2026-01-01 10:45,2026-01-01 20:28,UTI,Autorizado,24,9.72,Sim
+SOL-0018,Zé Foguetinho,Hospital Central das Flores,UPA do Lago Azul,2026-03-07 17:00,2026-03-11 03:13,Remoção,Autorizado,48,82.22,Não
+SOL-0019,Dona Abobrinha Silva,Clínica Pé de Feijão,Hospital das Casas,2026-02-21 14:00,2026-02-21 23:35,Internação,Cancelado,48,9.59,Sim
+SOL-0020,Florzinha Nunes,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-02-26 10:00,2026-02-26 15:34,Remoção,Autorizado,24,5.57,Sim
+SOL-0021,Florzinha Nunes,Clínica Pé de Feijão,Hospital do Bairro Feliz,2026-01-13 13:00,2026-01-13 16:51,UTI,Autorizado,6,3.85,Sim
+SOL-0022,Florzinha Nunes,Hospital das Casas,UPA do Lago Azul,2026-02-14 17:30,2026-02-16 09:18,Exame de alta complexidade,Autorizado,48,39.8,Sim
+SOL-0023,Carlos Carrossel,Hospital das Casas,Santa Rosa da Silva,2026-02-09 09:15,2026-02-09 13:42,Exame de alta complexidade,Pendente,6,4.45,Sim
+SOL-0024,Dona Abobrinha Silva,Hospital das Casas,Hospital do Bairro Feliz,2026-01-21 16:00,2026-01-22 09:59,UTI,Autorizado,12,17.99,Não
+SOL-0025,João Trator,UPA do Lago Azul,Hospital do Bairro Feliz,2026-01-04 20:30,2026-01-04 22:39,Cirurgia eletiva,Pendente,6,2.15,Sim
+SOL-0026,Florzinha Nunes,Hospital do Bairro Feliz,UPA do Lago Azul,2026-02-15 20:15,2026-02-16 11:37,UTI,Pendente,24,15.37,Sim
+SOL-0027,Carlos Carrossel,Clínica Pé de Feijão,UPA Nilvare,2026-02-21 19:15,2026-02-22 00:27,Internação,Cancelado,12,5.21,Sim
+SOL-0028,Florzinha Nunes,Clínica Pé de Feijão,UPA Nilvare,2026-02-05 15:30,2026-02-06 02:28,Exame de alta complexidade,Pendente,12,10.98,Sim
+SOL-0029,Robô Marques,UPA do Lago Azul,Santa Casa da Imaginação,2026-02-14 13:00,2026-02-14 19:18,Cirurgia eletiva,Autorizado,12,6.31,Sim
+SOL-0030,Sr. Guarda-Chuva,Santa Rosa da Silva,Santa Casa da Imaginação,2026-03-21 17:00,2026-03-24 09:26,Internação,Pendente,48,64.44,Não
+SOL-0031,Dona Abobrinha Silva,Santa Rosa da Silva,Hospital das Casas,2026-01-16 14:15,2026-01-19 10:21,Cirurgia eletiva,Autorizado,48,68.1,Não
+SOL-0032,Robô Marques,Santa Casa da Imaginação,UPA do Lago Azul,2026-02-20 15:45,2026-02-20 17:28,UTI,Autorizado,6,1.72,Sim
+SOL-0033,Luna Estrelinha,UPA Nilvare,Hospital Central das Flores,2026-03-17 15:15,2026-03-18 11:54,Remoção,Autorizado,48,20.66,Sim
+SOL-0034,Pedro Pedregulho,Hospital do Bairro Feliz,Santa Casa da Imaginação,2026-01-03 08:00,2026-01-03 18:10,UTI,Autorizado,12,10.17,Sim
+SOL-0035,Pedro Pedregulho,Hospital do Bairro Feliz,Hospital Central das Flores,2026-01-28 12:15,2026-01-28 23:54,UTI,Autorizado,24,11.65,Sim
+SOL-0036,Rafa Relâmpago,UPA Nilvare,Hospital do Bairro Feliz,2026-02-15 15:45,2026-02-15 22:34,Internação,Pendente,12,6.83,Sim
+SOL-0037,Carlos Carrossel,UPA do Lago Azul,Hospital das Casas,2026-01-24 17:00,2026-01-24 23:21,Internação,Autorizado,12,6.35,Sim
+SOL-0038,João Trator,UPA do Lago Azul,Santa Rosa da Silva,2026-02-11 18:45,2026-02-12 01:20,UTI,Autorizado,6,6.59,Não
+SOL-0039,Robô Marques,Clínica Pé de Feijão,UPA do Lago Azul,2026-01-13 16:45,2026-01-13 22:01,Exame de alta complexidade,Autorizado,6,5.28,Sim
+SOL-0040,Rafa Relâmpago,Clínica Pé de Feijão,Hospital das Casas,2026-03-06 17:15,2026-03-07 07:05,Exame de alta complexidade,Autorizado,24,13.84,Sim
+SOL-0041,Dona Abobrinha Silva,UPA Nilvare,Hospital do Bairro Feliz,2026-02-01 19:30,2026-02-01 22:37,Internação,Autorizado,12,3.12,Sim
+SOL-0042,Tia Goiabada,Santa Rosa da Silva,Hospital das Casas,2026-02-10 09:15,2026-02-11 18:09,Internação,Pendente,48,32.91,Sim
+SOL-0043,Capitão Planeta Souza,Hospital do Bairro Feliz,Santa Casa da Imaginação,2026-01-20 19:30,2026-01-20 22:37,Exame de alta complexidade,Autorizado,12,3.12,Sim
+SOL-0044,Zé Foguetinho,Hospital das Casas,UPA do Lago Azul,2026-01-13 14:45,2026-01-14 11:50,UTI,Negado,12,21.09,Não
+SOL-0045,Ana Banana,Hospital Central das Flores,UPA do Lago Azul,2026-03-07 14:30,2026-03-08 09:55,Cirurgia eletiva,Autorizado,48,19.43,Sim
+SOL-0046,Zé Foguetinho,UPA do Lago Azul,Hospital das Casas,2026-03-12 15:45,2026-03-12 19:07,Cirurgia eletiva,Autorizado,6,3.38,Sim
+SOL-0047,Florzinha Nunes,Santa Rosa da Silva,Santa Casa da Imaginação,2026-01-09 09:15,2026-01-09 11:27,UTI,Autorizado,6,2.21,Sim
+SOL-0048,Ana Banana,Hospital do Bairro Feliz,Hospital das Casas,2026-01-17 14:30,2026-01-19 09:00,Remoção,Autorizado,48,42.5,Sim
+SOL-0049,Ana Banana,Hospital Central das Flores,UPA Nilvare,2026-02-11 09:30,2026-02-11 11:16,Internação,Autorizado,6,1.78,Sim
+SOL-0050,Ana Banana,Santa Casa da Imaginação,Santa Rosa da Silva,2026-01-03 18:00,2026-01-04 14:02,Internação,Autorizado,24,20.04,Sim
+SOL-0051,Ana Banana,Santa Casa da Imaginação,UPA do Lago Azul,2026-01-16 15:00,2026-01-18 00:43,Cirurgia eletiva,Autorizado,24,33.72,Não
+SOL-0052,Ana Banana,UPA Nilvare,UPA do Lago Azul,2026-01-06 16:15,2026-01-06 23:53,UTI,Autorizado,6,7.64,Não
+SOL-0053,João Trator,UPA Nilvare,Hospital Central das Flores,2026-02-09 18:30,2026-02-10 01:06,UTI,Autorizado,12,6.6,Sim
+SOL-0054,Capitão Planeta Souza,Clínica Pé de Feijão,Santa Rosa da Silva,2026-01-03 12:00,2026-01-03 15:19,UTI,Autorizado,6,3.33,Sim
+SOL-0055,Tia Goiabada,Hospital do Bairro Feliz,Hospital Central das Flores,2026-02-01 15:00,2026-02-02 19:09,Exame de alta complexidade,Cancelado,48,28.16,Sim
+SOL-0056,Dona Abobrinha Silva,UPA Nilvare,Hospital Central das Flores,2026-02-09 19:15,2026-02-10 05:02,UTI,Autorizado,12,9.79,Sim
+SOL-0057,Carlos Carrossel,Hospital do Bairro Feliz,Hospital Central das Flores,2026-02-14 08:15,2026-02-14 12:42,Cirurgia eletiva,Autorizado,6,4.46,Sim
+SOL-0058,João Trator,Santa Casa da Imaginação,Clínica Pé de Feijão,2026-01-08 09:45,2026-01-09 02:39,Internação,Autorizado,24,16.9,Sim
+SOL-0059,Florzinha Nunes,UPA do Lago Azul,Hospital das Casas,2026-01-21 12:45,2026-01-21 18:16,Remoção,Autorizado,6,5.52,Sim
+SOL-0060,Florzinha Nunes,Santa Rosa da Silva,Hospital das Casas,2026-01-05 12:15,2026-01-05 22:17,Internação,Autorizado,24,10.04,Sim
+SOL-0061,Pedro Pedregulho,Clínica Pé de Feijão,Santa Rosa da Silva,2026-03-06 18:15,2026-03-06 20:06,Cirurgia eletiva,Pendente,12,1.85,Sim
+SOL-0062,Bia Bolinha,UPA do Lago Azul,UPA Nilvare,2026-01-19 14:00,2026-01-20 08:52,UTI,Autorizado,48,18.88,Sim
+SOL-0063,João Trator,Santa Casa da Imaginação,UPA Nilvare,2026-03-09 20:15,2026-03-11 07:07,Exame de alta complexidade,Autorizado,48,34.87,Sim
+SOL-0064,Pedro Pedregulho,UPA Nilvare,Hospital Central das Flores,2026-03-21 18:15,2026-03-21 22:34,Remoção,Autorizado,6,4.33,Sim
+SOL-0065,Florzinha Nunes,UPA Nilvare,Santa Rosa da Silva,2026-03-31 20:15,2026-03-31 23:57,UTI,Autorizado,6,3.7,Sim
+SOL-0066,Luna Estrelinha,Santa Rosa da Silva,UPA Nilvare,2026-01-06 10:30,2026-01-06 13:34,Internação,Autorizado,6,3.07,Sim
+SOL-0067,Dona Abobrinha Silva,Hospital do Bairro Feliz,Hospital Central das Flores,2026-03-22 16:15,2026-03-23 17:00,Internação,Negado,48,24.75,Sim
+SOL-0068,Robô Marques,Santa Rosa da Silva,UPA Nilvare,2026-03-06 16:00,2026-03-06 19:10,Internação,Pendente,6,3.17,Sim
+SOL-0069,João Trator,Santa Casa da Imaginação,Santa Rosa da Silva,2026-01-31 19:15,2026-02-01 06:25,Exame de alta complexidade,Pendente,12,11.17,Sim
+SOL-0070,Robô Marques,Hospital das Casas,Santa Rosa da Silva,2026-01-10 15:30,2026-01-10 19:29,Internação,Autorizado,6,3.99,Sim
+SOL-0071,Zé Foguetinho,Hospital Central das Flores,Clínica Pé de Feijão,2026-02-12 12:30,2026-02-12 14:52,Cirurgia eletiva,Cancelado,12,2.38,Sim
+SOL-0072,Ana Banana,UPA Nilvare,Hospital das Casas,2026-01-13 19:15,2026-01-14 22:16,Exame de alta complexidade,Autorizado,48,27.03,Sim
+SOL-0073,Maria Pipoca,UPA Nilvare,Hospital do Bairro Feliz,2026-01-16 16:15,2026-01-18 12:33,Internação,Autorizado,24,44.3,Não
+SOL-0074,Maria Pipoca,UPA Nilvare,Clínica Pé de Feijão,2026-01-10 16:45,2026-01-11 13:57,UTI,Autorizado,24,21.2,Sim
+SOL-0075,Robô Marques,Hospital das Casas,Hospital do Bairro Feliz,2026-01-12 10:30,2026-01-13 05:51,Remoção,Autorizado,24,19.35,Sim
+SOL-0076,Sr. Guarda-Chuva,Hospital Central das Flores,Santa Casa da Imaginação,2026-01-15 19:30,2026-01-16 05:42,Exame de alta complexidade,Autorizado,12,10.21,Sim
+SOL-0077,Zé Foguetinho,Hospital das Casas,Santa Casa da Imaginação,2026-01-01 15:45,2026-01-02 04:21,Cirurgia eletiva,Autorizado,48,12.6,Sim
+SOL-0078,Ana Banana,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-01-16 13:00,2026-01-17 08:42,Internação,Cancelado,24,19.71,Sim
+SOL-0079,Florzinha Nunes,Clínica Pé de Feijão,UPA Nilvare,2026-01-26 19:00,2026-01-26 23:51,Exame de alta complexidade,Cancelado,24,4.85,Sim
+SOL-0080,Capitão Planeta Souza,Santa Rosa da Silva,Hospital das Casas,2026-03-17 09:30,2026-03-19 01:30,Cirurgia eletiva,Autorizado,48,40.0,Sim
+SOL-0081,Luna Estrelinha,Hospital Central das Flores,Santa Casa da Imaginação,2026-03-26 12:15,2026-03-27 05:18,Cirurgia eletiva,Autorizado,12,17.05,Não
+SOL-0082,Robô Marques,UPA Nilvare,UPA do Lago Azul,2026-02-17 20:45,2026-02-18 00:40,Remoção,Autorizado,6,3.93,Sim
+SOL-0083,Sr. Guarda-Chuva,Hospital Central das Flores,UPA Nilvare,2026-01-11 08:45,2026-01-11 21:16,Cirurgia eletiva,Autorizado,48,12.52,Sim
+SOL-0084,Florzinha Nunes,Santa Casa da Imaginação,Hospital das Casas,2026-03-12 10:15,2026-03-13 04:16,Cirurgia eletiva,Negado,48,18.02,Sim
+SOL-0085,Tia Goiabada,UPA do Lago Azul,Santa Casa da Imaginação,2026-03-25 12:45,2026-03-25 19:54,Exame de alta complexidade,Autorizado,12,7.15,Sim
+SOL-0086,Robô Marques,Santa Casa da Imaginação,Clínica Pé de Feijão,2026-03-24 10:00,2026-03-24 19:35,Remoção,Autorizado,12,9.59,Sim
+SOL-0087,Robô Marques,UPA do Lago Azul,Hospital do Bairro Feliz,2026-02-12 20:45,2026-02-13 11:20,Internação,Autorizado,48,14.59,Sim
+SOL-0088,Ana Banana,Hospital das Casas,Clínica Pé de Feijão,2026-03-13 09:30,2026-03-13 19:04,UTI,Pendente,12,9.57,Sim
+SOL-0089,Florzinha Nunes,Santa Rosa da Silva,Hospital das Casas,2026-02-22 14:45,2026-02-22 19:48,Internação,Autorizado,12,5.05,Sim
+SOL-0090,Carlos Carrossel,Santa Rosa da Silva,UPA Nilvare,2026-03-15 13:15,2026-03-15 23:39,Exame de alta complexidade,Autorizado,12,10.41,Sim
+SOL-0091,Sr. Guarda-Chuva,UPA do Lago Azul,Hospital Central das Flores,2026-02-27 14:30,2026-02-27 17:26,Exame de alta complexidade,Cancelado,6,2.94,Sim
+SOL-0092,Maria Pipoca,UPA do Lago Azul,Hospital Central das Flores,2026-03-04 08:00,2026-03-08 00:16,Remoção,Pendente,48,88.27,Não
+SOL-0093,Bia Bolinha,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-02-27 11:00,2026-02-27 17:48,Internação,Cancelado,12,6.81,Sim
+SOL-0094,Luna Estrelinha,Santa Rosa da Silva,Clínica Pé de Feijão,2026-03-31 18:45,2026-03-31 19:50,UTI,Autorizado,6,1.09,Sim
+SOL-0095,Rafa Relâmpago,Hospital das Casas,UPA Nilvare,2026-01-05 18:30,2026-01-06 01:22,Exame de alta complexidade,Autorizado,12,6.87,Sim
+SOL-0096,Ana Banana,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-01-15 09:00,2026-01-15 23:47,Exame de alta complexidade,Autorizado,24,14.79,Sim
+SOL-0097,Robô Marques,Hospital do Bairro Feliz,Hospital Central das Flores,2026-03-18 08:00,2026-03-19 14:52,Cirurgia eletiva,Autorizado,24,30.88,Não
+SOL-0098,Florzinha Nunes,Santa Casa da Imaginação,UPA do Lago Azul,2026-02-01 15:15,2026-02-01 21:00,Cirurgia eletiva,Autorizado,12,5.75,Sim
+SOL-0099,Ana Banana,Santa Casa da Imaginação,UPA Nilvare,2026-01-25 15:45,2026-01-25 19:51,Cirurgia eletiva,Autorizado,6,4.1,Sim
+SOL-0100,Sr. Guarda-Chuva,Hospital das Casas,UPA Nilvare,2026-01-05 19:30,2026-01-06 17:55,Internação,Pendente,48,22.42,Sim
+SOL-0101,Zé Foguetinho,UPA Nilvare,Hospital Central das Flores,2026-03-06 09:15,2026-03-09 00:22,UTI,Autorizado,48,63.12,Não
+SOL-0102,Ana Banana,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-01-29 12:30,2026-01-29 21:19,UTI,Pendente,6,8.83,Não
+SOL-0103,Capitão Planeta Souza,Hospital Central das Flores,Santa Casa da Imaginação,2026-03-04 14:00,2026-03-05 03:09,Internação,Cancelado,12,13.15,Não
+SOL-0104,Sr. Guarda-Chuva,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-01-19 14:00,2026-01-19 17:03,Cirurgia eletiva,Negado,6,3.06,Sim
+SOL-0105,Sr. Guarda-Chuva,Hospital do Bairro Feliz,UPA Nilvare,2026-01-11 10:30,2026-01-11 21:16,Exame de alta complexidade,Autorizado,12,10.78,Sim
+SOL-0106,João Trator,Clínica Pé de Feijão,Santa Rosa da Silva,2026-03-27 19:45,2026-03-29 05:58,Internação,Autorizado,24,34.23,Não
+SOL-0107,Carlos Carrossel,UPA do Lago Azul,Santa Casa da Imaginação,2026-02-05 09:30,2026-02-07 16:57,UTI,Autorizado,48,55.45,Não
+SOL-0108,Rafa Relâmpago,Hospital do Bairro Feliz,Santa Rosa da Silva,2026-02-09 20:45,2026-02-09 23:55,Cirurgia eletiva,Autorizado,6,3.17,Sim
+SOL-0109,João Trator,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-02-27 11:30,2026-02-28 00:12,Exame de alta complexidade,Autorizado,24,12.71,Sim
+SOL-0110,Sr. Guarda-Chuva,Hospital Central das Flores,Santa Rosa da Silva,2026-03-22 20:45,2026-03-22 23:52,Internação,Autorizado,6,3.13,Sim
+SOL-0111,Capitão Planeta Souza,UPA Nilvare,Hospital do Bairro Feliz,2026-01-09 17:30,2026-01-10 15:29,Remoção,Autorizado,24,21.99,Sim
+SOL-0112,Maria Pipoca,Hospital das Casas,Hospital Central das Flores,2026-03-30 13:30,2026-03-31 07:36,Internação,Autorizado,24,18.11,Sim
+SOL-0113,Florzinha Nunes,Clínica Pé de Feijão,UPA do Lago Azul,2026-01-30 09:45,2026-02-02 03:55,Cirurgia eletiva,Pendente,48,66.17,Não
+SOL-0114,Capitão Planeta Souza,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-03-05 10:45,2026-03-05 21:29,Cirurgia eletiva,Pendente,12,10.74,Sim
+SOL-0115,Luna Estrelinha,Clínica Pé de Feijão,Santa Rosa da Silva,2026-01-20 17:15,2026-01-21 05:42,Remoção,Autorizado,24,12.45,Sim
+SOL-0116,Tia Goiabada,UPA do Lago Azul,Hospital do Bairro Feliz,2026-01-26 14:15,2026-01-26 22:17,Exame de alta complexidade,Autorizado,12,8.04,Sim
+SOL-0117,Carlos Carrossel,Santa Casa da Imaginação,Hospital Central das Flores,2026-02-11 10:45,2026-02-11 18:24,Internação,Autorizado,6,7.65,Não
+SOL-0118,Maria Pipoca,Santa Casa da Imaginação,UPA Nilvare,2026-02-23 15:45,2026-02-23 21:33,Remoção,Pendente,12,5.8,Sim
+SOL-0119,Florzinha Nunes,Hospital das Casas,UPA Nilvare,2026-01-31 19:00,2026-02-01 09:28,Cirurgia eletiva,Autorizado,24,14.48,Sim
+SOL-0120,Tia Goiabada,Hospital das Casas,Hospital Central das Flores,2026-02-03 11:45,2026-02-03 15:48,Cirurgia eletiva,Pendente,12,4.06,Sim
+SOL-0121,Bia Bolinha,Clínica Pé de Feijão,Santa Casa da Imaginação,2026-03-16 11:30,2026-03-16 17:09,Remoção,Autorizado,6,5.66,Sim
+SOL-0122,Maria Pipoca,Clínica Pé de Feijão,Hospital Central das Flores,2026-03-25 20:00,2026-03-28 02:34,Exame de alta complexidade,Pendente,48,54.58,Não
+SOL-0123,Rafa Relâmpago,Hospital das Casas,Hospital Central das Flores,2026-01-30 15:30,2026-01-30 17:31,Internação,Autorizado,6,2.02,Sim
+SOL-0124,Capitão Planeta Souza,UPA do Lago Azul,Hospital do Bairro Feliz,2026-03-16 11:00,2026-03-16 18:00,Remoção,Autorizado,24,7.01,Sim
+SOL-0125,Dona Abobrinha Silva,Hospital das Casas,UPA do Lago Azul,2026-03-27 08:00,2026-03-27 18:40,UTI,Autorizado,24,10.68,Sim
+SOL-0126,Tia Goiabada,Clínica Pé de Feijão,Santa Rosa da Silva,2026-02-02 08:15,2026-02-02 11:06,Cirurgia eletiva,Autorizado,6,2.86,Sim
+SOL-0127,Rafa Relâmpago,UPA Nilvare,UPA do Lago Azul,2026-02-09 09:15,2026-02-09 12:46,Internação,Autorizado,6,3.53,Sim
+SOL-0128,Robô Marques,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-02-20 18:15,2026-02-20 21:03,Cirurgia eletiva,Autorizado,6,2.81,Sim
+SOL-0129,Florzinha Nunes,Hospital Central das Flores,Hospital das Casas,2026-02-06 18:30,2026-02-09 09:38,Remoção,Pendente,48,63.14,Não
+SOL-0130,Carlos Carrossel,Hospital do Bairro Feliz,Santa Rosa da Silva,2026-02-23 14:00,2026-02-24 01:06,Exame de alta complexidade,Autorizado,24,11.1,Sim
+SOL-0131,Tia Goiabada,Santa Casa da Imaginação,UPA Nilvare,2026-01-01 14:15,2026-01-02 00:55,Remoção,Pendente,48,10.67,Sim
+SOL-0132,Capitão Planeta Souza,Hospital das Casas,UPA do Lago Azul,2026-02-28 20:15,2026-03-01 03:20,Exame de alta complexidade,Autorizado,12,7.09,Sim
+SOL-0133,Luna Estrelinha,Hospital das Casas,Santa Rosa da Silva,2026-03-21 13:15,2026-03-21 16:36,UTI,Pendente,12,3.35,Sim
+SOL-0134,Dona Abobrinha Silva,Clínica Pé de Feijão,UPA do Lago Azul,2026-01-14 14:45,2026-01-15 00:35,Internação,Cancelado,12,9.84,Sim
+SOL-0135,Maria Pipoca,UPA Nilvare,Hospital do Bairro Feliz,2026-03-03 13:00,2026-03-04 23:33,UTI,Autorizado,48,34.55,Sim
+SOL-0136,Tia Goiabada,Hospital do Bairro Feliz,Hospital das Casas,2026-01-29 17:45,2026-01-29 21:18,UTI,Autorizado,12,3.56,Sim
+SOL-0137,João Trator,UPA do Lago Azul,Santa Rosa da Silva,2026-03-08 10:45,2026-03-08 19:05,UTI,Autorizado,24,8.34,Sim
+SOL-0138,Luna Estrelinha,Santa Casa da Imaginação,Santa Rosa da Silva,2026-03-13 20:00,2026-03-14 11:06,Remoção,Pendente,24,15.11,Sim
+SOL-0139,Carlos Carrossel,Hospital das Casas,Hospital do Bairro Feliz,2026-02-09 18:45,2026-02-10 06:31,Cirurgia eletiva,Autorizado,24,11.77,Sim
+SOL-0140,Pedro Pedregulho,Hospital Central das Flores,Hospital do Bairro Feliz,2026-02-26 10:00,2026-02-26 13:15,UTI,Autorizado,6,3.25,Sim
+SOL-0141,Maria Pipoca,Hospital do Bairro Feliz,Hospital das Casas,2026-03-21 20:45,2026-03-22 02:23,Internação,Autorizado,12,5.64,Sim
+SOL-0142,Bia Bolinha,Santa Rosa da Silva,Santa Casa da Imaginação,2026-02-25 13:00,2026-02-26 21:25,Internação,Autorizado,48,32.43,Sim
+SOL-0143,Dona Abobrinha Silva,UPA do Lago Azul,Hospital das Casas,2026-01-11 19:30,2026-01-11 22:49,Exame de alta complexidade,Autorizado,6,3.32,Sim
+SOL-0144,Zé Foguetinho,Hospital Central das Flores,UPA Nilvare,2026-01-18 08:00,2026-01-18 13:36,Exame de alta complexidade,Autorizado,6,5.61,Sim
+SOL-0145,Sr. Guarda-Chuva,Hospital das Casas,UPA Nilvare,2026-01-22 18:15,2026-01-22 22:04,Cirurgia eletiva,Autorizado,6,3.83,Sim
+SOL-0146,Pedro Pedregulho,Santa Rosa da Silva,Hospital das Casas,2026-03-20 12:45,2026-03-20 23:48,Exame de alta complexidade,Autorizado,12,11.06,Sim
+SOL-0147,Luna Estrelinha,Hospital Central das Flores,Clínica Pé de Feijão,2026-02-03 17:15,2026-02-04 00:40,Exame de alta complexidade,Autorizado,24,7.42,Sim
+SOL-0148,João Trator,Clínica Pé de Feijão,Hospital do Bairro Feliz,2026-02-05 18:30,2026-02-07 07:50,Internação,Negado,48,37.34,Sim
+SOL-0149,Sr. Guarda-Chuva,Hospital das Casas,Santa Rosa da Silva,2026-01-07 18:30,2026-01-08 23:58,Internação,Autorizado,48,29.47,Sim
+SOL-0150,Rafa Relâmpago,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-03-10 18:45,2026-03-11 17:22,Remoção,Autorizado,24,22.62,Sim
+SOL-0151,Rafa Relâmpago,Hospital das Casas,Santa Rosa da Silva,2026-02-12 20:00,2026-02-14 02:49,Internação,Autorizado,48,30.83,Sim
+SOL-0152,Pedro Pedregulho,Hospital Central das Flores,Santa Casa da Imaginação,2026-03-08 12:30,2026-03-09 06:26,UTI,Autorizado,24,17.94,Sim
+SOL-0153,Rafa Relâmpago,UPA Nilvare,Hospital do Bairro Feliz,2026-03-20 18:45,2026-03-22 12:20,UTI,Autorizado,48,41.59,Sim
+SOL-0154,Capitão Planeta Souza,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-03-20 18:00,2026-03-20 21:37,Cirurgia eletiva,Autorizado,6,3.62,Sim
+SOL-0155,Ana Banana,Santa Rosa da Silva,UPA do Lago Azul,2026-02-15 16:15,2026-02-16 22:04,UTI,Autorizado,48,29.82,Sim
+SOL-0156,Dona Abobrinha Silva,Santa Casa da Imaginação,Clínica Pé de Feijão,2026-03-02 10:15,2026-03-02 17:47,UTI,Autorizado,6,7.54,Não
+SOL-0157,Pedro Pedregulho,Clínica Pé de Feijão,UPA do Lago Azul,2026-01-09 18:15,2026-01-10 02:55,Internação,Autorizado,24,8.67,Sim
+SOL-0158,Bia Bolinha,UPA Nilvare,Clínica Pé de Feijão,2026-03-13 13:45,2026-03-15 07:38,Internação,Autorizado,48,41.89,Sim
+SOL-0159,Pedro Pedregulho,Clínica Pé de Feijão,UPA Nilvare,2026-01-04 14:15,2026-01-05 00:48,Internação,Autorizado,12,10.55,Sim
+SOL-0160,Carlos Carrossel,UPA do Lago Azul,Santa Casa da Imaginação,2026-03-12 18:15,2026-03-13 01:01,Remoção,Autorizado,12,6.78,Sim
+SOL-0161,Tia Goiabada,Hospital do Bairro Feliz,UPA Nilvare,2026-02-23 17:15,2026-02-24 08:52,Exame de alta complexidade,Negado,24,15.62,Sim
+SOL-0162,Tia Goiabada,UPA Nilvare,Clínica Pé de Feijão,2026-01-01 14:45,2026-01-02 23:07,UTI,Autorizado,48,32.37,Sim
+SOL-0163,Pedro Pedregulho,Clínica Pé de Feijão,Santa Casa da Imaginação,2026-01-14 12:15,2026-01-14 17:25,Cirurgia eletiva,Negado,6,5.18,Sim
+SOL-0164,Luna Estrelinha,Hospital do Bairro Feliz,Santa Casa da Imaginação,2026-02-04 18:45,2026-02-05 16:10,UTI,Autorizado,24,21.43,Sim
+SOL-0165,Pedro Pedregulho,Santa Rosa da Silva,Clínica Pé de Feijão,2026-03-06 08:15,2026-03-08 02:37,UTI,Cancelado,24,42.37,Não
+SOL-0166,Robô Marques,UPA do Lago Azul,Hospital das Casas,2026-02-11 11:45,2026-02-11 22:38,Remoção,Autorizado,24,10.89,Sim
+SOL-0167,Pedro Pedregulho,Hospital das Casas,Clínica Pé de Feijão,2026-03-09 19:00,2026-03-09 23:22,Remoção,Pendente,6,4.38,Sim
+SOL-0168,Sr. Guarda-Chuva,UPA do Lago Azul,Clínica Pé de Feijão,2026-01-28 14:00,2026-01-28 16:03,Internação,Autorizado,12,2.06,Sim
+SOL-0169,Rafa Relâmpago,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-01-21 13:15,2026-01-21 14:48,Internação,Autorizado,6,1.56,Sim
+SOL-0170,Florzinha Nunes,UPA Nilvare,Hospital das Casas,2026-01-06 09:30,2026-01-06 19:10,Internação,Pendente,12,9.67,Sim
+SOL-0171,Sr. Guarda-Chuva,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-02-19 09:15,2026-02-19 11:22,Internação,Pendente,12,2.13,Sim
+SOL-0172,Sr. Guarda-Chuva,UPA do Lago Azul,UPA Nilvare,2026-03-22 18:30,2026-03-23 05:27,UTI,Autorizado,48,10.96,Sim
+SOL-0173,Dona Abobrinha Silva,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-02-13 14:30,2026-02-13 19:51,Internação,Negado,6,5.36,Sim
+SOL-0174,Capitão Planeta Souza,Hospital Central das Flores,Hospital do Bairro Feliz,2026-02-17 13:45,2026-02-17 17:56,Exame de alta complexidade,Autorizado,24,4.19,Sim
+SOL-0175,Sr. Guarda-Chuva,Santa Casa da Imaginação,Clínica Pé de Feijão,2026-03-08 20:00,2026-03-09 00:31,Remoção,Autorizado,24,4.52,Sim
+SOL-0176,Maria Pipoca,Santa Rosa da Silva,Santa Casa da Imaginação,2026-01-12 17:30,2026-01-13 00:19,Cirurgia eletiva,Negado,12,6.83,Sim
+SOL-0177,João Trator,Hospital das Casas,UPA Nilvare,2026-01-07 08:30,2026-01-08 18:24,UTI,Cancelado,48,33.9,Sim
+SOL-0178,Capitão Planeta Souza,Hospital das Casas,Santa Casa da Imaginação,2026-03-17 13:30,2026-03-17 17:21,UTI,Autorizado,12,3.86,Sim
+SOL-0179,Dona Abobrinha Silva,UPA Nilvare,Santa Rosa da Silva,2026-01-15 18:00,2026-01-17 03:58,Internação,Autorizado,48,33.97,Sim
+SOL-0180,Robô Marques,Clínica Pé de Feijão,UPA Nilvare,2026-02-15 09:45,2026-02-18 18:33,Exame de alta complexidade,Pendente,48,80.8,Não
+SOL-0181,Bia Bolinha,Hospital Central das Flores,Santa Rosa da Silva,2026-01-04 13:15,2026-01-05 10:09,Remoção,Autorizado,24,20.9,Sim
+SOL-0182,Ana Banana,Santa Casa da Imaginação,Hospital das Casas,2026-03-22 11:45,2026-03-22 20:47,Remoção,Autorizado,12,9.04,Sim
+SOL-0183,Luna Estrelinha,Santa Rosa da Silva,UPA do Lago Azul,2026-02-14 17:30,2026-02-14 23:37,Remoção,Negado,12,6.12,Sim
+SOL-0184,Pedro Pedregulho,Clínica Pé de Feijão,Hospital Central das Flores,2026-01-22 15:45,2026-01-22 21:46,Exame de alta complexidade,Autorizado,24,6.02,Sim
+SOL-0185,Dona Abobrinha Silva,UPA do Lago Azul,Hospital das Casas,2026-03-31 11:15,2026-04-01 04:21,Remoção,Autorizado,24,17.1,Sim
+SOL-0186,João Trator,UPA do Lago Azul,Santa Casa da Imaginação,2026-01-20 11:30,2026-01-20 21:24,UTI,Autorizado,24,9.9,Sim
+SOL-0187,Pedro Pedregulho,UPA Nilvare,Clínica Pé de Feijão,2026-01-14 10:00,2026-01-14 21:14,Cirurgia eletiva,Negado,12,11.24,Sim
+SOL-0188,Dona Abobrinha Silva,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-02-25 12:15,2026-02-25 13:39,UTI,Pendente,6,1.41,Sim
+SOL-0189,Dona Abobrinha Silva,UPA Nilvare,Santa Rosa da Silva,2026-03-01 08:00,2026-03-02 07:57,UTI,Autorizado,48,23.96,Sim
+SOL-0190,Sr. Guarda-Chuva,Hospital Central das Flores,Santa Rosa da Silva,2026-03-22 12:45,2026-03-22 16:33,Exame de alta complexidade,Autorizado,6,3.8,Sim
+SOL-0191,Maria Pipoca,Hospital Central das Flores,Santa Rosa da Silva,2026-02-01 14:45,2026-02-01 22:48,Remoção,Pendente,12,8.06,Sim
+SOL-0192,Dona Abobrinha Silva,Hospital do Bairro Feliz,Hospital das Casas,2026-03-28 10:00,2026-03-29 03:10,Internação,Pendente,48,17.18,Sim
+SOL-0193,Capitão Planeta Souza,Hospital do Bairro Feliz,Santa Rosa da Silva,2026-02-01 20:45,2026-02-02 02:37,Exame de alta complexidade,Autorizado,12,5.87,Sim
+SOL-0194,Bia Bolinha,Santa Rosa da Silva,UPA Nilvare,2026-02-22 16:15,2026-02-23 03:18,Exame de alta complexidade,Pendente,24,11.06,Sim
+SOL-0195,João Trator,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-01-14 08:30,2026-01-14 17:48,UTI,Autorizado,12,9.31,Sim
+SOL-0196,Tia Goiabada,UPA do Lago Azul,Clínica Pé de Feijão,2026-01-13 17:45,2026-01-14 00:28,Cirurgia eletiva,Autorizado,12,6.72,Sim
+SOL-0197,Rafa Relâmpago,UPA Nilvare,Santa Rosa da Silva,2026-02-22 19:45,2026-02-23 10:13,Remoção,Negado,12,14.47,Não
+SOL-0198,João Trator,Hospital das Casas,Santa Casa da Imaginação,2026-01-16 19:30,2026-01-16 22:13,Internação,Autorizado,6,2.73,Sim
+SOL-0199,Dona Abobrinha Silva,Hospital Central das Flores,UPA do Lago Azul,2026-02-23 14:30,2026-02-23 23:55,Exame de alta complexidade,Cancelado,24,9.43,Sim
+SOL-0200,Maria Pipoca,Santa Rosa da Silva,Hospital Central das Flores,2026-03-09 11:45,2026-03-09 23:55,Internação,Pendente,48,12.17,Sim
+SOL-0201,Pedro Pedregulho,Hospital Central das Flores,Clínica Pé de Feijão,2026-03-23 11:45,2026-03-23 14:57,Exame de alta complexidade,Autorizado,12,3.2,Sim
+SOL-0202,Carlos Carrossel,Hospital do Bairro Feliz,UPA do Lago Azul,2026-02-07 20:15,2026-02-09 12:07,Cirurgia eletiva,Negado,48,39.87,Sim
+SOL-0203,Florzinha Nunes,Santa Casa da Imaginação,Hospital das Casas,2026-03-29 12:45,2026-03-29 22:16,Cirurgia eletiva,Autorizado,12,9.53,Sim
+SOL-0204,Robô Marques,Hospital das Casas,UPA do Lago Azul,2026-03-25 12:30,2026-03-26 19:38,Internação,Autorizado,48,31.14,Sim
+SOL-0205,Pedro Pedregulho,Santa Casa da Imaginação,Santa Rosa da Silva,2026-02-16 10:30,2026-02-18 01:29,Cirurgia eletiva,Pendente,48,38.99,Sim
+SOL-0206,Dona Abobrinha Silva,UPA Nilvare,Hospital das Casas,2026-01-18 16:30,2026-01-18 18:24,Internação,Autorizado,6,1.91,Sim
+SOL-0207,Dona Abobrinha Silva,UPA Nilvare,UPA do Lago Azul,2026-02-02 17:00,2026-02-02 20:34,Exame de alta complexidade,Autorizado,12,3.58,Sim
+SOL-0208,Capitão Planeta Souza,Clínica Pé de Feijão,Hospital Central das Flores,2026-01-20 11:45,2026-01-20 20:09,Internação,Autorizado,12,8.41,Sim
+SOL-0209,Florzinha Nunes,Hospital das Casas,Santa Rosa da Silva,2026-03-12 20:30,2026-03-13 00:21,Internação,Negado,12,3.85,Sim
+SOL-0210,Carlos Carrossel,Santa Casa da Imaginação,Hospital das Casas,2026-02-26 18:00,2026-02-26 20:01,UTI,Autorizado,6,2.02,Sim
+SOL-0211,Rafa Relâmpago,Santa Rosa da Silva,UPA Nilvare,2026-03-13 08:45,2026-03-16 15:43,UTI,Autorizado,48,78.98,Não
+SOL-0212,João Trator,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-03-11 17:00,2026-03-11 23:17,Remoção,Autorizado,12,6.29,Sim
+SOL-0213,Pedro Pedregulho,Hospital Central das Flores,Hospital do Bairro Feliz,2026-02-07 15:30,2026-02-09 11:35,Internação,Autorizado,48,44.09,Sim
+SOL-0214,Dona Abobrinha Silva,Hospital Central das Flores,Hospital das Casas,2026-02-16 18:00,2026-02-16 22:10,Cirurgia eletiva,Pendente,6,4.18,Sim
+SOL-0215,Carlos Carrossel,Hospital das Casas,UPA do Lago Azul,2026-01-13 16:45,2026-01-14 05:30,UTI,Negado,48,12.75,Sim
+SOL-0216,Dona Abobrinha Silva,UPA Nilvare,Hospital do Bairro Feliz,2026-03-22 10:30,2026-03-22 13:09,Exame de alta complexidade,Negado,6,2.66,Sim
+SOL-0217,Luna Estrelinha,Hospital Central das Flores,Santa Casa da Imaginação,2026-03-12 20:15,2026-03-13 07:57,Remoção,Autorizado,24,11.71,Sim
+SOL-0218,Maria Pipoca,UPA do Lago Azul,Santa Rosa da Silva,2026-02-07 12:30,2026-02-08 15:02,Cirurgia eletiva,Pendente,48,26.54,Sim
+SOL-0219,Ana Banana,UPA Nilvare,Hospital das Casas,2026-02-14 11:45,2026-02-14 14:10,Cirurgia eletiva,Autorizado,6,2.42,Sim
+SOL-0220,Pedro Pedregulho,Hospital das Casas,UPA Nilvare,2026-03-23 09:00,2026-03-25 02:12,Remoção,Autorizado,48,41.21,Sim
+SOL-0221,Sr. Guarda-Chuva,Santa Rosa da Silva,UPA do Lago Azul,2026-02-21 12:00,2026-02-21 16:51,Exame de alta complexidade,Autorizado,6,4.85,Sim
+SOL-0222,Tia Goiabada,UPA do Lago Azul,Clínica Pé de Feijão,2026-03-26 08:45,2026-03-26 17:14,Remoção,Pendente,12,8.49,Sim
+SOL-0223,Ana Banana,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-01-11 11:00,2026-01-12 00:52,UTI,Pendente,48,13.88,Sim
+SOL-0224,Ana Banana,Hospital Central das Flores,UPA do Lago Azul,2026-02-23 20:00,2026-02-24 00:51,Cirurgia eletiva,Autorizado,6,4.85,Sim
+SOL-0225,Rafa Relâmpago,Clínica Pé de Feijão,UPA Nilvare,2026-02-03 12:15,2026-02-03 20:13,Remoção,Autorizado,48,7.98,Sim
+SOL-0226,Sr. Guarda-Chuva,Santa Rosa da Silva,Hospital Central das Flores,2026-01-07 15:00,2026-01-07 17:55,Exame de alta complexidade,Autorizado,6,2.92,Sim
+SOL-0227,Bia Bolinha,UPA Nilvare,UPA do Lago Azul,2026-01-02 18:45,2026-01-03 00:30,Internação,Autorizado,12,5.76,Sim
+SOL-0228,Sr. Guarda-Chuva,UPA do Lago Azul,Santa Rosa da Silva,2026-03-02 11:15,2026-03-02 12:11,Internação,Cancelado,6,0.94,Sim
+SOL-0229,Sr. Guarda-Chuva,Hospital Central das Flores,Clínica Pé de Feijão,2026-01-12 11:00,2026-01-12 15:26,Remoção,Autorizado,12,4.44,Sim
+SOL-0230,Bia Bolinha,Hospital Central das Flores,UPA do Lago Azul,2026-01-24 08:30,2026-01-24 11:06,Remoção,Negado,12,2.61,Sim
+SOL-0231,João Trator,UPA Nilvare,Hospital do Bairro Feliz,2026-02-28 18:30,2026-02-28 19:27,Internação,Pendente,6,0.95,Sim
+SOL-0232,Dona Abobrinha Silva,UPA Nilvare,Hospital das Casas,2026-03-29 17:00,2026-03-31 04:12,UTI,Cancelado,48,35.21,Sim
+SOL-0233,Rafa Relâmpago,Hospital Central das Flores,UPA Nilvare,2026-03-04 17:00,2026-03-05 07:38,Exame de alta complexidade,Autorizado,24,14.64,Sim
+SOL-0234,Luna Estrelinha,Santa Rosa da Silva,Hospital das Casas,2026-01-22 10:00,2026-01-23 14:33,Exame de alta complexidade,Autorizado,24,28.55,Não
+SOL-0235,Sr. Guarda-Chuva,Hospital Central das Flores,Santa Casa da Imaginação,2026-02-27 12:30,2026-02-28 04:02,Remoção,Autorizado,24,15.54,Sim
+SOL-0236,Sr. Guarda-Chuva,Hospital das Casas,Santa Rosa da Silva,2026-03-19 19:00,2026-03-19 23:45,Exame de alta complexidade,Cancelado,12,4.76,Sim
+SOL-0237,Zé Foguetinho,Clínica Pé de Feijão,UPA Nilvare,2026-02-01 14:45,2026-02-03 08:21,Exame de alta complexidade,Autorizado,48,41.61,Sim
+SOL-0238,Dona Abobrinha Silva,UPA do Lago Azul,Clínica Pé de Feijão,2026-01-01 13:30,2026-01-02 04:21,Internação,Autorizado,24,14.86,Sim
+SOL-0239,Capitão Planeta Souza,Santa Rosa da Silva,Hospital do Bairro Feliz,2026-01-19 20:15,2026-01-21 13:42,Remoção,Autorizado,24,41.46,Não
+SOL-0240,Pedro Pedregulho,Santa Casa da Imaginação,Hospital Central das Flores,2026-03-05 13:00,2026-03-06 03:54,UTI,Autorizado,48,14.9,Sim
+SOL-0241,Dona Abobrinha Silva,Santa Rosa da Silva,UPA do Lago Azul,2026-01-08 18:45,2026-01-10 13:30,Remoção,Negado,48,42.76,Sim
+SOL-0242,João Trator,Hospital das Casas,Santa Casa da Imaginação,2026-02-19 15:00,2026-02-19 23:04,Remoção,Autorizado,24,8.07,Sim
+SOL-0243,Ana Banana,Santa Rosa da Silva,Hospital Central das Flores,2026-02-03 16:30,2026-02-04 07:27,UTI,Autorizado,48,14.95,Sim
+SOL-0244,Dona Abobrinha Silva,Clínica Pé de Feijão,Hospital do Bairro Feliz,2026-01-24 20:30,2026-01-25 06:59,Remoção,Pendente,24,10.49,Sim
+SOL-0245,João Trator,Hospital das Casas,UPA do Lago Azul,2026-02-01 08:45,2026-02-01 19:29,Exame de alta complexidade,Pendente,24,10.74,Sim
+SOL-0246,Dona Abobrinha Silva,UPA do Lago Azul,Hospital das Casas,2026-01-20 13:00,2026-01-21 04:15,Internação,Autorizado,24,15.26,Sim
+SOL-0247,Florzinha Nunes,Clínica Pé de Feijão,UPA Nilvare,2026-03-14 15:15,2026-03-15 22:09,Internação,Cancelado,24,30.91,Não
+SOL-0248,Zé Foguetinho,Hospital Central das Flores,Clínica Pé de Feijão,2026-03-17 17:15,2026-03-18 03:21,UTI,Autorizado,24,10.11,Sim
+SOL-0249,Pedro Pedregulho,UPA do Lago Azul,Clínica Pé de Feijão,2026-01-04 08:00,2026-01-04 20:24,Internação,Pendente,24,12.4,Sim
+SOL-0250,Ana Banana,Santa Rosa da Silva,Hospital Central das Flores,2026-03-23 14:00,2026-03-23 17:36,Internação,Cancelado,6,3.61,Sim
+SOL-0251,Luna Estrelinha,Santa Rosa da Silva,Clínica Pé de Feijão,2026-03-27 16:45,2026-03-27 20:04,UTI,Cancelado,12,3.33,Sim
+SOL-0252,Ana Banana,Hospital das Casas,Hospital do Bairro Feliz,2026-01-29 10:00,2026-01-30 12:24,Remoção,Pendente,24,26.41,Não
+SOL-0253,Sr. Guarda-Chuva,UPA Nilvare,Hospital do Bairro Feliz,2026-01-07 12:45,2026-01-07 15:10,Internação,Cancelado,6,2.42,Sim
+SOL-0254,Luna Estrelinha,UPA Nilvare,UPA do Lago Azul,2026-03-28 19:30,2026-03-29 06:45,Cirurgia eletiva,Autorizado,48,11.25,Sim
+SOL-0255,Luna Estrelinha,Hospital das Casas,Hospital do Bairro Feliz,2026-02-19 09:30,2026-02-20 09:39,UTI,Pendente,48,24.15,Sim
+SOL-0256,Luna Estrelinha,UPA do Lago Azul,UPA Nilvare,2026-01-02 15:15,2026-01-02 20:09,Internação,Cancelado,6,4.9,Sim
+SOL-0257,Pedro Pedregulho,UPA do Lago Azul,Clínica Pé de Feijão,2026-02-17 19:15,2026-02-21 11:25,Exame de alta complexidade,Pendente,48,88.18,Não
+SOL-0258,Zé Foguetinho,Hospital Central das Flores,Clínica Pé de Feijão,2026-03-22 09:45,2026-03-22 17:50,Internação,Autorizado,24,8.09,Sim
+SOL-0259,Zé Foguetinho,Santa Casa da Imaginação,Hospital Central das Flores,2026-01-19 13:15,2026-01-19 16:19,UTI,Autorizado,6,3.07,Sim
+SOL-0260,Zé Foguetinho,Clínica Pé de Feijão,Hospital Central das Flores,2026-01-20 12:45,2026-01-20 20:55,Remoção,Pendente,48,8.18,Sim
+SOL-0261,Bia Bolinha,Clínica Pé de Feijão,Hospital das Casas,2026-02-12 20:15,2026-02-13 05:57,Exame de alta complexidade,Autorizado,24,9.71,Sim
+SOL-0262,Robô Marques,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-03-07 08:15,2026-03-07 20:01,UTI,Cancelado,48,11.78,Sim
+SOL-0263,Robô Marques,UPA Nilvare,Hospital do Bairro Feliz,2026-02-25 12:15,2026-02-25 16:49,UTI,Autorizado,12,4.58,Sim
+SOL-0264,Rafa Relâmpago,UPA do Lago Azul,Hospital das Casas,2026-02-07 10:00,2026-02-08 06:17,UTI,Autorizado,48,20.29,Sim
+SOL-0265,Sr. Guarda-Chuva,Hospital Central das Flores,Santa Casa da Imaginação,2026-03-09 12:15,2026-03-10 09:21,UTI,Autorizado,24,21.11,Sim
+SOL-0266,João Trator,Hospital das Casas,Clínica Pé de Feijão,2026-01-24 10:15,2026-01-24 13:56,Internação,Pendente,12,3.69,Sim
+SOL-0267,Bia Bolinha,Hospital Central das Flores,Hospital das Casas,2026-03-19 19:45,2026-03-20 01:58,UTI,Autorizado,24,6.23,Sim
+SOL-0268,Rafa Relâmpago,Hospital do Bairro Feliz,Santa Casa da Imaginação,2026-01-26 08:00,2026-01-28 02:22,Remoção,Pendente,48,42.38,Sim
+SOL-0269,Bia Bolinha,Santa Casa da Imaginação,UPA Nilvare,2026-02-12 12:45,2026-02-12 18:01,Exame de alta complexidade,Autorizado,6,5.27,Sim
+SOL-0270,Rafa Relâmpago,Hospital do Bairro Feliz,Hospital das Casas,2026-03-27 12:15,2026-03-27 23:30,Internação,Autorizado,12,11.26,Sim
+SOL-0271,Pedro Pedregulho,Santa Rosa da Silva,UPA do Lago Azul,2026-02-17 17:00,2026-02-18 05:09,Remoção,Autorizado,24,12.16,Sim
+SOL-0272,Bia Bolinha,Santa Casa da Imaginação,Santa Rosa da Silva,2026-02-15 19:15,2026-02-16 15:31,Remoção,Negado,24,20.27,Sim
+SOL-0273,Tia Goiabada,Hospital do Bairro Feliz,Clínica Pé de Feijão,2026-01-08 12:00,2026-01-08 20:10,Remoção,Autorizado,48,8.18,Sim
+SOL-0274,Bia Bolinha,Santa Rosa da Silva,Hospital das Casas,2026-02-01 09:15,2026-02-01 14:02,Remoção,Pendente,12,4.79,Sim
+SOL-0275,Ana Banana,UPA do Lago Azul,Hospital do Bairro Feliz,2026-01-04 08:00,2026-01-04 17:50,Remoção,Autorizado,12,9.84,Sim
+SOL-0276,Florzinha Nunes,Hospital do Bairro Feliz,UPA do Lago Azul,2026-01-31 19:45,2026-01-31 21:06,UTI,Autorizado,6,1.35,Sim
+SOL-0277,Robô Marques,Hospital Central das Flores,Clínica Pé de Feijão,2026-01-16 15:45,2026-01-16 21:40,UTI,Autorizado,24,5.93,Sim
+SOL-0278,Capitão Planeta Souza,Santa Rosa da Silva,UPA Nilvare,2026-01-30 11:15,2026-01-31 00:45,Internação,Cancelado,48,13.51,Sim
+SOL-0279,Luna Estrelinha,UPA Nilvare,Hospital Central das Flores,2026-02-19 19:45,2026-02-20 01:10,Cirurgia eletiva,Autorizado,6,5.42,Sim
+SOL-0280,João Trator,Santa Casa da Imaginação,Clínica Pé de Feijão,2026-01-31 13:45,2026-02-01 09:37,Internação,Autorizado,24,19.87,Sim
+SOL-0281,Zé Foguetinho,UPA do Lago Azul,UPA Nilvare,2026-01-19 18:30,2026-01-20 02:40,Internação,Autorizado,12,8.17,Sim
+SOL-0282,Rafa Relâmpago,UPA Nilvare,Santa Casa da Imaginação,2026-03-09 10:00,2026-03-09 23:17,Internação,Autorizado,24,13.29,Sim
+SOL-0283,Bia Bolinha,UPA Nilvare,Santa Rosa da Silva,2026-02-23 14:45,2026-02-23 19:53,Internação,Autorizado,6,5.14,Sim
+SOL-0284,Luna Estrelinha,Santa Rosa da Silva,Clínica Pé de Feijão,2026-03-24 17:30,2026-03-25 12:34,Internação,Autorizado,24,19.08,Sim
+SOL-0285,Sr. Guarda-Chuva,Clínica Pé de Feijão,UPA do Lago Azul,2026-02-02 09:00,2026-02-02 17:42,Internação,Autorizado,48,8.71,Sim
+SOL-0286,Pedro Pedregulho,Hospital Central das Flores,UPA Nilvare,2026-03-24 10:00,2026-03-24 15:29,Remoção,Pendente,6,5.49,Sim
+SOL-0287,Zé Foguetinho,Hospital do Bairro Feliz,Hospital Central das Flores,2026-01-11 15:15,2026-01-12 03:29,Cirurgia eletiva,Pendente,48,12.24,Sim
+SOL-0288,Zé Foguetinho,Hospital do Bairro Feliz,Santa Rosa da Silva,2026-03-15 12:30,2026-03-15 21:24,Cirurgia eletiva,Pendente,12,8.91,Sim
+SOL-0289,Dona Abobrinha Silva,Hospital do Bairro Feliz,Hospital Central das Flores,2026-03-20 19:15,2026-03-22 05:43,Exame de alta complexidade,Pendente,48,34.48,Sim
+SOL-0290,Robô Marques,Hospital das Casas,Santa Casa da Imaginação,2026-02-08 17:45,2026-02-09 02:08,Cirurgia eletiva,Autorizado,48,8.39,Sim
+SOL-0291,Zé Foguetinho,Clínica Pé de Feijão,Hospital do Bairro Feliz,2026-03-07 16:45,2026-03-08 13:29,UTI,Autorizado,48,20.74,Sim
+SOL-0292,Robô Marques,Hospital das Casas,Santa Casa da Imaginação,2026-02-11 15:30,2026-02-11 23:15,Internação,Negado,24,7.75,Sim
+SOL-0293,Dona Abobrinha Silva,Clínica Pé de Feijão,Hospital das Casas,2026-01-21 16:00,2026-01-21 20:47,Exame de alta complexidade,Pendente,24,4.79,Sim
+SOL-0294,Rafa Relâmpago,Santa Rosa da Silva,Hospital Central das Flores,2026-02-15 19:00,2026-02-16 14:30,UTI,Autorizado,12,19.51,Não
+SOL-0295,Capitão Planeta Souza,Hospital do Bairro Feliz,Hospital Central das Flores,2026-03-27 13:15,2026-03-27 23:12,Remoção,Autorizado,12,9.96,Sim
+SOL-0296,Maria Pipoca,Santa Casa da Imaginação,Hospital do Bairro Feliz,2026-03-02 12:15,2026-03-02 19:37,Remoção,Autorizado,48,7.37,Sim
+SOL-0297,Maria Pipoca,Hospital do Bairro Feliz,UPA Nilvare,2026-03-05 14:15,2026-03-06 08:10,Remoção,Autorizado,48,17.93,Sim
+SOL-0298,Maria Pipoca,Santa Casa da Imaginação,Hospital Central das Flores,2026-02-18 15:45,2026-02-19 00:58,Exame de alta complexidade,Autorizado,24,9.22,Sim
+SOL-0299,Capitão Planeta Souza,Santa Rosa da Silva,UPA do Lago Azul,2026-03-18 14:30,2026-03-18 19:28,Exame de alta complexidade,Autorizado,6,4.98,Sim
+SOL-0300,Florzinha Nunes,Santa Casa da Imaginação,UPA do Lago Azul,2026-02-08 10:30,2026-02-08 15:55,UTI,Autorizado,12,5.42,Sim
