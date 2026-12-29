@@ -1,0 +1,57 @@
+// ============================================================
+// Medidas DAX — Análise de SLA (dados fictícios)
+// Tabela: solicitacoes
+// ============================================================
+
+// Total de solicitações no contexto do filtro
+Total de Solicitações =
+COUNTROWS ( solicitacoes )
+
+// Solicitações respondidas dentro do prazo
+Dentro do SLA =
+CALCULATE (
+    [Total de Solicitações],
+    solicitacoes[dentro_sla] = "Sim"
+)
+
+// Solicitações fora do prazo
+Fora do SLA =
+[Total de Solicitações] - [Dentro do SLA]
+
+// Percentual dentro do SLA (medida, recalcula com os filtros)
+% Dentro do SLA =
+DIVIDE ( [Dentro do SLA], [Total de Solicitações], 0 )
+
+// Tempo médio de resposta em horas
+Tempo Médio de Resposta (h) =
+AVERAGE ( solicitacoes[tempo_resposta_horas] )
+
+// Maior tempo de resposta no período filtrado
+Maior Tempo de Resposta (h) =
+MAX ( solicitacoes[tempo_resposta_horas] )
+
+// ============================================================
+// Volumetria e remoções
+// ============================================================
+
+// Solicitações de remoção no contexto do filtro
+Total de Remoções =
+CALCULATE (
+    [Total de Solicitações],
+    solicitacoes[tipo_solicitacao] = "Remoção"
+)
+
+// Remoções dentro do prazo
+Remoções Dentro do SLA =
+CALCULATE (
+    [Dentro do SLA],
+    solicitacoes[tipo_solicitacao] = "Remoção"
+)
+
+// Percentual de remoções dentro do prazo
+% Remoções Dentro do SLA =
+DIVIDE ( [Remoções Dentro do SLA], [Total de Remoções], 0 )
+
+// Participação das remoções no volume total
+% Remoções no Volume =
+DIVIDE ( [Total de Remoções], [Total de Solicitações], 0 )
